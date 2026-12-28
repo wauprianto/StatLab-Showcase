@@ -2,7 +2,7 @@
 ## Studi kasus · Perbandingan hasil belajar
 
 **Method / Metode:** two-sided Welch independent-samples t-test  
-**Source / Sumber:** [StatLab public synthetic demo](https://statlab-smoky-one.vercel.app/?demo=1), checked 28 December 2026.  
+**Source / Sumber:** [StatLab public synthetic demo](https://statlab-demo.vercel.app/?demo=1), checked 28 December 2026.  
 **Scope / Cakupan:** educational synthetic example; not real participant data. Hanya contoh sintetis untuk pembelajaran, bukan data responden nyata.
 
 ## 1. Research question / Pertanyaan penelitian
@@ -96,7 +96,7 @@ Perhitungan independen dijalankan dengan SciPy 1.17.0. Pembulatan dapat berbeda 
 
 ## 5. Reproduce in StatLab / Reproduksi di StatLab
 
-1. Open the [public demo](https://statlab-smoky-one.vercel.app/?demo=1) and select **Studi hasil belajar**.
+1. Open the [public demo](https://statlab-demo.vercel.app/?demo=1) and select **Studi hasil belajar**.
 2. Open **Flow** to inspect the stages, then **Analyze → Uji Welch**.
 3. Choose **Hybrid vs Konvensional** and **α = 0.05** (displayed as 0,05).
 4. Compare the displayed n, mean, SD, t, df, p, 95% interval and d to the independent output. The UI displays p < 0.001 rather than the full decimal.
