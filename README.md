@@ -6,7 +6,7 @@
 **From data to defensible statistical conclusions.**  
 *Dari data menuju kesimpulan statistik yang dapat dipertanggungjawabkan.*
 
-[Open interactive demo / Coba demo](https://statlab-smoky-one.vercel.app/?demo=1) · [Open StatLab / Buka StatLab](https://statlab-smoky-one.vercel.app/) · [Reproducible case study / Studi kasus](CASE_STUDY.md)
+[Open interactive demo / Coba demo](https://statlab-demo.vercel.app/?demo=1) · [Open StatLab / Buka StatLab](https://statlab-studio.vercel.app/) · [Reproducible case study / Studi kasus](CASE_STUDY.md)
 
 **Portfolio case study · Documentation only · Private application source**  
 **Verified public demo: 28 December 2026**
@@ -25,7 +25,7 @@ The goal is not simply to produce charts or p-values, but to help researchers un
 
 ### Try the public demo
 
-1. Open the [interactive demonstration](https://statlab-smoky-one.vercel.app/?demo=1). No account is required.
+1. Open the [interactive demonstration](https://statlab-demo.vercel.app/?demo=1). No account is required.
 2. Select **Studi hasil belajar** (learning outcomes). The example contains **140 synthetic observations**, displayed through aggregate statistics and binned visualizations.
 3. Explore **Flow** to inspect the research stages, then open **Analyze** to switch between distribution, simple OLS regression and the two-sample Welch t-test.
 4. Select **Hybrid vs Konvensional** and a 5% significance level in Welch. Open **Journal** to review the same result and its interpretation.
@@ -103,7 +103,7 @@ Fokusnya adalah penelitian yang transparan, interpretatif, dan dapat direproduks
 
 ### Coba demo interaktif
 
-1. Buka [demo publik StatLab](https://statlab-smoky-one.vercel.app/?demo=1) tanpa login.
+1. Buka [demo publik StatLab](https://statlab-demo.vercel.app/?demo=1) tanpa login.
 2. Pilih **Studi hasil belajar**, yang memuat ringkasan agregat dari **140 observasi sintetis**.
 3. Buka **Flow** untuk menjelajahi tahap penelitian, lalu **Analyze** untuk memilih Distribusi, Regresi OLS sederhana atau Uji Welch.
 4. Pada Uji Welch, pilih **Hybrid vs Konvensional** dengan taraf signifikansi 5%. Buka **Journal** untuk melihat hasil dan interpretasi yang sama.
