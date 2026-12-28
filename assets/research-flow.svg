@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="710" viewBox="0 0 920 710" role="img" aria-labelledby="title desc">
+<title id="title">StatLab research workflow / Alur penelitian</title>
+<desc id="desc">Create or open a project, prepare data, explore, select method, check assumptions, analyze, review diagnostics, report in Journal, then save and verify or discard unsaved changes.</desc>
+<defs>
+  <marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9z" fill="#597bb2"/></marker>
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#142747} .label{font-size:17px;font-weight:700} .sub{font-size:13px;fill:#436284} .num{font-size:13px;font-weight:700;fill:#fff} .line{stroke:#597bb2;stroke-width:2.5;fill:none;marker-end:url(#arr)} .card{fill:white;stroke:#c2d1e7;stroke-width:1.4} .footer{font-size:12px;fill:#556b85}</style>
+</defs>
+<rect width="920" height="710" rx="25" fill="#f5f2e9"/>
+<rect x="20" y="20" width="880" height="90" rx="18" fill="#153d86"/>
+<text x="44" y="55" font-size="14" font-weight="700" style="fill:#ffbd72;letter-spacing:2px">STATLAB / RESEARCH STUDIO</text>
+<text x="44" y="87" font-size="27" font-weight="700" fill="white" style="fill:white">Research workflow · Alur penelitian</text>
+<rect x="259" y="133" width="402" height="61" rx="15" fill="#dce8fa" stroke="#a8bee4"/>
+<text x="460" y="158" text-anchor="middle" class="label">Create or open a named project</text>
+<text x="460" y="178" text-anchor="middle" class="sub">Buat atau buka project · Registered workspace</text>
+<path d="M460 194 V211 H170 V226" class="line"/>
+<g transform="translate(41 229)">
+  <rect width="258" height="84" rx="13" class="card"/><circle cx="25" cy="23" r="15" fill="#2456a7"/><text x="25" y="28" text-anchor="middle" class="num">1</text>
+  <text x="49" y="27" class="label">Data</text><text x="19" y="51" class="sub">Import, profile &amp; clean</text><text x="19" y="68" class="sub">Impor, profil, pembersihan</text>
+</g>
+<path d="M299 271 H330" class="line"/>
+<g transform="translate(331 229)">
+  <rect width="258" height="84" rx="13" class="card"/><circle cx="25" cy="23" r="15" fill="#2456a7"/><text x="25" y="28" text-anchor="middle" class="num">2</text>
+  <text x="49" y="27" class="label">Explore · Eksplorasi</text><text x="19" y="51" class="sub">Distributions &amp; relationships</text><text x="19" y="68" class="sub">Sebaran dan hubungan</text>
+</g>
+<path d="M589 271 H620" class="line"/>
+<g transform="translate(621 229)">
+  <rect width="258" height="84" rx="13" class="card"/><circle cx="25" cy="23" r="15" fill="#2456a7"/><text x="25" y="28" text-anchor="middle" class="num">3</text>
+  <text x="49" y="27" class="label">Method · Metode</text><text x="19" y="51" class="sub">Question, design &amp; variables</text><text x="19" y="68" class="sub">Tujuan, desain, variabel</text>
+</g>
+<path d="M750 313 V338" class="line"/>
+<g transform="translate(621 339)">
+  <rect width="258" height="84" rx="13" class="card"/><circle cx="25" cy="23" r="15" fill="#ab6125"/><text x="25" y="28" text-anchor="middle" class="num">4</text>
+  <text x="49" y="27" class="label">Assumptions · Asumsi</text><text x="19" y="51" class="sub">Check conditions &amp; limitations</text><text x="19" y="68" class="sub">Periksa syarat dan batasan</text>
+</g>
+<path d="M621 381 H590" class="line"/>
+<g transform="translate(331 339)">
+  <rect width="258" height="84" rx="13" class="card"/><circle cx="25" cy="23" r="15" fill="#2456a7"/><text x="25" y="28" text-anchor="middle" class="num">5</text>
+  <text x="49" y="27" class="label">Analyze · Analisis</text><text x="19" y="51" class="sub">Estimate, test &amp; visualize</text><text x="19" y="68" class="sub">Estimasi, uji, visualisasi</text>
+</g>
+<path d="M331 381 H300" class="line"/>
+<g transform="translate(41 339)">
+  <rect width="258" height="84" rx="13" class="card"/><circle cx="25" cy="23" r="15" fill="#ab6125"/><text x="25" y="28" text-anchor="middle" class="num">6</text>
+  <text x="49" y="27" class="label">Diagnostics · Diagnostik</text><text x="19" y="51" class="sub">Review fit and uncertainty</text><text x="19" y="68" class="sub">Tinjau model dan ketidakpastian</text>
+</g>
+<path d="M170 423 V445" class="line"/>
+<g transform="translate(41 446)">
+  <rect width="838" height="82" rx="13" fill="#e1e9f8" stroke="#b0c3e0"/>
+  <circle cx="25" cy="23" r="15" fill="#2456a7"/><text x="25" y="28" text-anchor="middle" class="num">7</text>
+  <text x="49" y="28" class="label">Scientific Journal · Laporan ilmiah</text>
+  <text x="20" y="52" class="sub">Interpret results, document limitations, assemble report / Interpretasi, batasan, laporan</text>
+  <text x="20" y="69" class="sub">Review assumptions again when needed · Tinjau kembali tahap sesuai kebutuhan</text>
+</g>
+<path d="M460 528 V540 H243 V550" class="line"/>
+<path d="M460 528 V540 H677 V550" class="line"/>
+<rect x="41" y="552" width="404" height="84" rx="13" fill="#153d86"/>
+<text x="243" y="581" text-anchor="middle" font-size="17" font-weight="700" style="fill:white">Save &amp; Exit · Simpan &amp; Keluar</text>
+<text x="243" y="606" text-anchor="middle" font-size="13" style="fill:#d8e8fa">Verify saved progress / Verifikasi progres</text>
+<rect x="475" y="552" width="404" height="84" rx="13" fill="#fff" stroke="#b7c8da"/>
+<text x="677" y="581" text-anchor="middle" class="label">Discard · Buang perubahan</text>
+<text x="677" y="606" text-anchor="middle" class="sub">Unsaved work only / Hanya perubahan belum disimpan</text>
+<text x="460" y="661" text-anchor="middle" class="footer">Registered workspace lifecycle · Demo follows stages using separate synthetic examples</text>
+<text x="460" y="680" text-anchor="middle" class="footer">Conceptual workflow, not private deployment architecture · Alur konseptual, bukan arsitektur internal</text>
+</svg>
