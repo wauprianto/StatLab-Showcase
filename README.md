@@ -9,7 +9,7 @@
 [Open interactive demo / Coba demo](https://statlab-demo.vercel.app/?demo=1) · [Open StatLab / Buka StatLab](https://statlab-studio.vercel.app/) · [Reproducible case study / Studi kasus](CASE_STUDY.md)
 
 **Portfolio case study · Documentation only · Private application source**  
-**Verified public demo: 28 December 2026**
+**Source & deployment review: 29 December 2026 · Prior interactive demo check: 28 December 2026**
 
 </div>
 
@@ -39,7 +39,7 @@ The demo is interactive but deliberately limited to example data; it is not the 
 
 Seven connected stages organize the research work. Data profiling, cleaning and a variable dictionary support preparation; assumptions, diagnostics and interpretation encourage review before reporting. A stage indicator is evidence availability, **not** an automatic scientific approval.
 
-Registered users first create or open a named project. Changes can be saved and verified before leaving, or uncommitted workspace changes can be discarded. Already saved records are not erased by discard. The public demo remains separate from account workspaces.
+Authorized Developer or enabled Free accounts first create or open a named project. Changes can be saved and verified before leaving, or uncommitted workspace changes can be discarded. Already saved records are not erased by discard. The public demo remains separate from account workspaces.
 
 ### What the product demonstrates
 
@@ -59,13 +59,27 @@ Registered users first create or open a named project. Changes can be saved and 
 | Environment | Intended use |
 | --- | --- |
 | Public demo | Explore aggregate synthetic examples without signing in. |
-| Registered Free workspace | Basic methods and personal projects, subject to account limits (two successful analyses per month). |
+| Free workspace (when enabled) | Basic methods and personal projects; documented quota of two successful analyses per month. Public activation and registration depend on release settings; the showcase does not promise open signup. |
 | Authorized Developer Studio | Extended method catalogue and specialist research labs. Some methods require the local Python runtime. |
 | Pro | Planned access tier; not advertised here as a purchasable or available subscription. |
 
 **Technology:** React · TypeScript · Vite · Node.js · Python for supported local statistical methods · PostgreSQL/Supabase for persistent account data · Vercel for web delivery · GitHub Actions for automated verification.
 
-The broader established method catalogue includes 48 browser-based and 11 additional local Python methods across 10 families; specialist labs extend the catalogue. This does **not** mean that every method is enabled in the demo or Free account.
+The established base catalogue includes 48 browser-based and 11 additional local Python methods across 10 families; specialist labs extend the catalogue. This does **not** mean that every method is enabled in the demo or Free account.
+
+### December release highlights · Atlas & Research Frontier
+
+| Update | What it adds |
+| --- | --- |
+| Atlas Data Universe | Unified responsive research interface, accessible navigation and optional animated headers. |
+| Missing Data & Sensitivity Lab | Complete-case and multiple-imputation comparisons, pooled estimates and sensitivity scenarios for supported continuous-response designs. |
+| Complex Survey 2.0 | Weighted logistic regression, supported multistage survey estimates and raking, with explicit design limitations. |
+| Longitudinal & Panel Data Lab | Fixed effects, selected random-effects and random-intercept models, panel diagnostics and aggregate evidence. |
+| Research Learning | Design-based method guidance, worked examples and practice; not automatic scientific approval. |
+| My Projects | Named projects, checkpoint verification, conflict handling, restoring saved results without rerunning and clear save/discard choices. |
+| Web & Windows | Authorized workspace synchronization; specialist local Python methods remain runtime-dependent. |
+
+The research frontier features are intended for the authorized Developer Studio unless explicitly supported by another access tier. They are not all available in the public demo. The 28 December branded-domain production build was reported READY by Vercel; the prior project-lifecycle release records 155 passing tests in its release commit. These are recorded release checks, not newly rerun tests or validation of every research design.
 
 ### Reproducible statistical case study
 
@@ -115,7 +129,7 @@ Demo tidak menampilkan data pengguna, tidak membuka proyek privat, dan bukan aks
 
 Lihat [diagram Research Flow](assets/research-flow.svg). Tujuh tahap terhubung dari Data hingga Journal. Profil data, pembersihan dan kamus variabel mendukung persiapan penelitian. Indikator tahap menandakan ketersediaan bukti, bukan jaminan bahwa metode sudah valid secara ilmiah.
 
-Setelah login, pengguna membuat atau membuka Project. Progres dan hasil yang disimpan dapat dibuka kembali; keluar dari Project menyediakan pilihan simpan terverifikasi atau buang perubahan kerja yang belum tersimpan. Discard tidak menghapus catatan yang sudah tersimpan.
+Pada akun Developer atau Free yang diaktifkan, pengguna membuat atau membuka Project. Progres dan hasil yang disimpan dapat dibuka kembali; keluar dari Project menyediakan pilihan simpan terverifikasi atau buang perubahan kerja yang belum tersimpan. Discard tidak menghapus catatan yang sudah tersimpan.
 
 ### Kemampuan utama
 
@@ -132,9 +146,16 @@ Setelah login, pengguna membuat atau membuka Project. Progres dan hasil yang dis
 
 Katalog dasar yang telah tersedia mencakup 48 metode berbasis browser dan 11 metode Python lokal dalam 10 kelompok, di luar tambahan lab khusus. Akses setiap metode berbeda menurut akun dan runtime.
 
-**Akses:** demo sintetis tanpa akun; Free dengan fitur dasar dan kuota (dua analisis berhasil per bulan); Developer Studio terotorisasi dengan metode dan lab lanjutan. Pro masih direncanakan, bukan layanan berbayar yang diklaim tersedia.
+**Akses:** demo sintetis tanpa akun; Free dengan fitur dasar dan kuota (dua analisis berhasil per bulan) jika diaktifkan; Developer Studio terotorisasi dengan metode dan lab lanjutan. Pendaftaran publik bergantung pada konfigurasi rilis, bukan otomatis terbuka. Pro masih direncanakan, bukan layanan berbayar yang diklaim tersedia.
 
 **Teknologi:** React, TypeScript, Vite, Node.js, Python untuk metode lokal tertentu, PostgreSQL/Supabase, Vercel dan GitHub Actions.
+
+### Pembaruan terbaru · Atlas & Research Frontier
+
+- Missing Data & Sensitivity, Complex Survey 2.0, Panel Data dan Learning Mode untuk desain yang didukung.
+- Antarmuka Atlas dengan navigasi responsif dan proyek bernama; checkpoint terverifikasi serta pemulihan hasil tanpa menjalankan analisis ulang.
+- Sinkronisasi ruang kerja Developer web–Windows dan metode Python lokal.
+- Deployment domain bermerek 28 Desember tercatat READY di Vercel. Rilis gateway proyek sebelumnya mencatat 155 pengujian lulus. Fase ini meninjau catatan rilis, bukan menjalankan ulang seluruh pengujian atau mengklaim seluruh metode tervalidasi.
 
 ### Studi kasus
 
